@@ -49,3 +49,5 @@ La documentación del proyecto se encuentra disponible en el archivo PDF de este
 Nota:
 
 Proyecto educativo desarrollado con datos ficticios y con fines de aprendizaje y práctica.
+Elaborado por: Martha Cobos  
+Licenciada en Comunicación Social | En formación en Administración de Salesforce.
