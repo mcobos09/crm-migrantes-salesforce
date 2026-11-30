@@ -46,6 +46,6 @@ Documentación
 
 La documentación del proyecto se encuentra disponible en el archivo PDF de este repositorio.
 
-Nota
+Nota:
 
 Proyecto educativo desarrollado con datos ficticios y con fines de aprendizaje y práctica.
